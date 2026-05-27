@@ -1,0 +1,9 @@
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX proj: <http://matspace.local/agent-tom/at_qm-ingest1#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+<http://mat-space.eu/graph/family2#Person>
+        a                owl:Class;
+        rdfs:comment     "Person is a subclass of IndependentContinuant, representing an individual human being that possesses qualities such as identity, age, and health. As an independent continuant, a Person serves as a bearer of these qualities and cannot inhere in any other entity, thus specializing the broader concept of independent continuants by focusing on human entities."@en;
+        rdfs:label       "Person"@en;
+        rdfs:subClassOf  <http://www.ifomis.org/bfo/1.1/snap#IndependentContinuant> .
